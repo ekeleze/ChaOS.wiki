@@ -1,5 +1,4 @@
 # Setting up ChaOS
-**NOTE: Skip this tutorial if you already know how to make VMs in VMware, its the same process lol.**
 
 ### Creating the VM
 **You need to have VMware Player or VMware Workstation Pro installed to proceed, check that you have them.**
@@ -10,4 +9,7 @@
 
 **3.** Delete the disk that VMware created because it won't work.
 
-**4.** Run the VM and enjoy using ChaOS!
+**4.** Click finish and then add the disk from **https://github.com/ekeleze/ChaOS/blob/main/Tools/Disk.vmdk?raw=true**.
+
+### Running the vm
+**Just click the ⏯️ button and that's it!**
