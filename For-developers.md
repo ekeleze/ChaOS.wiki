@@ -11,11 +11,11 @@ If you don't follow the guidelines, your commit will be rolled back or your pull
 For a pull request to be accepted, you must provide a changelog (use the example below to help if needed). 
 Also a video of the changes if possible (Video is optional).
 
-`Changelog:`
-`- Change 1`
-`- Change 2`
-`- Change 3`
-    `extra info here if needed, like a description`
+`Changelog:`<br>
+`- Change 1`<br
+`- Change 2`<br>
+`- Change 3`<br>
+`     extra info here if needed, like a description`<br>
 
 For a core dev, provide the changelog in the commit description.
 If you provide a video just post it on youtube and provide the link in the description as well.
