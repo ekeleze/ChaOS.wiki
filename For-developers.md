@@ -28,7 +28,7 @@ Also, if performance or speed is the reason it will be denied.
 
 If someone comments to not mess with something, don't mess with it or your pull request or commit will be denied
 
-## General code guidelines
+## Code guidelines
 
 Make comments, we don't want the code to be confusing.<br> 
 If there are no comments to explain something new, your pull request or your pull request or commit may be denied depending on who looks at it.
