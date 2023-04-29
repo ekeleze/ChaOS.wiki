@@ -26,7 +26,19 @@ You should probably say what you changed in the changelog if you do change somet
 
 Also, if performance or speed is the reason it will be denied.
 
+If someone comments to not mess with something, don't mess with it or your pull request or commit will be denied
+
 ## General code guidelines
 
-This file is unfinished, this part will be added later.
-For now, just don't be an asshole.
+Make comments, we don't want the code to be confusing.<br> 
+If there are no comments to explain something new, your pull request or your pull request or commit may be denied depending on who looks at it.
+
+If someone comments to not mess with something, don't mess with it or your pull request or commit will be denied.
+
+If someone pushes before you do and it causes conflict, don't overwrite their changes.<br> 
+Instead, just copy your changes this way you can both keep your changes.
+
+If the conflict makes it so you cannot copy your changes, discuss this with the person who pushed before you and see what they want to do about it.
+
+# Happy coding!
+
