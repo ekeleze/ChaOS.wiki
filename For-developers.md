@@ -30,6 +30,8 @@ If someone comments to not mess with something, don't mess with it or your pull 
 
 ## Code guidelines
 
+### Rules
+
 Make comments, we don't want the code to be confusing.<br> 
 If there are no comments to explain something new, your pull request or your pull request or commit may be denied depending on who looks at it.
 
