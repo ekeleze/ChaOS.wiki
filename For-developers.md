@@ -12,7 +12,7 @@ For a pull request to be accepted, you must provide a changelog (use the example
 Also a video of the changes if possible (Video is optional).
 
 `Changelog:`<br>
-`- Change 1`<br
+`- Change 1`<br>
 `- Change 2`<br>
 `- Change 3`<br>
 `     extra info here if needed, like a description`<br>
