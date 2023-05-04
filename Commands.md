@@ -1,34 +1,38 @@
-# help
-### Just gives help like its name says
+# List of commands currently implemented in ChaOS
 
-# username
-### Allows you to change usernames
-### Syntaxes: username set (your username here), username
+### help
+Shows a list of commands similar to this page.
 
-# credits
-### Shows the contributors of ChaOS
+### username
+Allows you to change your username.
+Example: username set [your username here]
 
-# cls/clear
+### credits
+Shows the wonderful people that helped make ChaOS what it is now,
+
+### cls/clear
 ### Clears the screen
 
-# color
-### Allows you to use colors
-### Syntaxes: color (color from the list), color list
+### color
+Allows you to change the color of ChaOS
+Example 1 (changes color): color [color here]
+Example 2 (lists possible colors): color list
 
-# t/time
-### Shows the time
+### t/time
+Shows the time
 
-# echo
-### Echoes what you say, works like in MS-DOS
+### echo
+Repeats what you inputted
+Example: echo example
+(It would print "example" to the console)
 
-# sd/shutdown
-### Shuts down ChaOS
+### sd/shutdown
+Shuts down ChaOS
 
-# rb/reboot
-### Reboots ChaOS
+### rb/reboot
+Reboots ChaOS
 
-# disk
-### Gives disk info
+### disk
+Shows disk info
 
-# cd/dir/mkdir/touch/rd/del/lb/notepad
-### Disk commands, works like in MS-DOS
+### todo: add disk commands. They work like in MS-DOS for the most part.
