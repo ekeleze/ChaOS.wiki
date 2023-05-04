@@ -15,7 +15,7 @@ Also a video of the changes if possible (Video is optional).
 `- Change 1`<br>
 `- Change 2`<br>
 `- Change 3`<br>
-`     extra info here if needed, like a description`<br>
+`     extra info about your change here if needed, like a description`<br>
 
 For a core dev, provide the changelog in the commit description.
 If you provide a video just post it on youtube and provide the link in the description as well.
