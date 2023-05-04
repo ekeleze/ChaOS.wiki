@@ -35,4 +35,4 @@ Reboots ChaOS
 ### disk
 Shows disk info
 
-### todo: add disk commands. They work like in MS-DOS for the most part.
+### todo: add disk commands to this page. They work like in MS-DOS for the most part.
