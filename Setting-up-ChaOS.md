@@ -1,6 +1,6 @@
 # Setting up ChaOS
 
-**You need to have a VM software such as VMware Player or VirtualBox installed.**
+**Important: before you can tun ChaOS you need to have a VM software such as VMware Player or VirtualBox installed.**
 
 ## Setting up and running the most recent version of ChaOS
 ***
