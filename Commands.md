@@ -11,7 +11,7 @@ Example: username set [your username here]
 Shows the wonderful people that helped make ChaOS what it is now,
 
 ### cls/clear
-### Clears the screen
+Clears the screen
 
 ### color
 Allows you to change the color of ChaOS
