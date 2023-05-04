@@ -9,3 +9,6 @@ After ChaOS is set up, you might need help with the functions. You can see a lis
 
 ## Developing for ChaOS
 
+Before you start developing, [check out the developer documentation](https://github.com/ChaOS-org/ChaOS/wiki/For-developers).
+
+After that, just make a branch, start developing, and make a pull request when you have made some changes.
