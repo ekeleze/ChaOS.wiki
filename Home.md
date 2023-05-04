@@ -3,4 +3,4 @@
 
 ## Getting started
 
-I (ekeleze) recoomend checking out [this page](https://github.com/ChaOS-org/ChaOS/wiki/Setting-up-ChaOS) to get ChaOS set up.
+First off, you should get ChaOS set up using [this page](https://github.com/ChaOS-org/ChaOS/wiki/Setting-up-ChaOS).
