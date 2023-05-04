@@ -37,8 +37,7 @@ If the conflict makes it so you cannot copy your changes, discuss this with the 
 Never make changes to a system that already works unless you have a good reason.
 If you do, the commit will be rolled back/pull request denied.
 You should probably say why you changed it in the changelog if you do change something for a better chance at the change staying.
-
-Also, if performance or speed is the reason it will be denied.
+If performance or speed is the reason it will be denied.
 
 # Happy coding!
 
