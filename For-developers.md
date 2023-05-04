@@ -1,7 +1,7 @@
 # Documentation for developers.
 
-This page has documentation and guidelines. 
-All devs (core devs, or otherwise) need to follow the guidelines on this page.
+This page has documentation and guidelines for developers. <br>
+All devs (core devs, or otherwise) need to follow the guidelines on this page.<br>
 If you don't follow the guidelines, your commit will be rolled back or your pull request will be denied.
 
 ## Pull Request/Commit Guidelines
