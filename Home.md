@@ -1,2 +1,2 @@
-# Welcome to the ChaOS wiki!
-**Here's some extra help that ChaOS doesn't give by itelf!**
+# Welcome to the ChaOS wiki.
+**Here you can find some extra information about ChaOS.**
